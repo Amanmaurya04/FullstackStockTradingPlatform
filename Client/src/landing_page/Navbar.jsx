@@ -18,13 +18,13 @@ function Navbar() {
       style={{ backgroundColor: "#FFF" }}
     >
       <div className="container p-2">
-        <a className="navbar-brand" href="#">
+        <Link className="navbar-brand" to="/" onClick={()=>scrollTo(0,0)}>
           <img
             src="/media/images/logo.svg"
             className="navbar-logo"
             alt="Logo"
           />
-        </a>
+        </Link>
         <button
           className="navbar-toggler"
           type="button"
