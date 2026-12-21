@@ -35,7 +35,7 @@ const Login = () => {
         <div className="auth-card">
           <div className="auth-company-logo">
             <div className="mark">K</div>
-            <span>Kite Clone</span>
+            <span>Kite</span>
           </div>
 
           <div className="auth-heading">Login to your account</div>
